@@ -7,7 +7,8 @@ name = "pboot-mail"
 version = "0.1.0"
 description = "Python 家族的 邮件发送统一抽象：校验/模板/转义/幂等/频率限制/批量汇总（对齐家族 MAIL-BEHAVIOR 规范 I01~I20）"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
+license-files = ["LICENSE.txt"]
 dependencies = []
 
 [project.optional-dependencies]
